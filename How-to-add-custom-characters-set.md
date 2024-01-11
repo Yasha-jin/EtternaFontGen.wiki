@@ -5,7 +5,7 @@ The reason this exist is for 2 reasons :
 - Separate niche character from the base sets to keep etterna load time low.
 - Preservation, in case i don't update the tool anymore, and the community want to add support for more characters. (feels free to post them in issues for easier sharing)
 
-### WARNING : THE MORE CHARACTER YOU HAVE, THE MORE TIME ETTERNA WILL TAKE TO LOAD !
+**WARNING : THE MORE CHARACTER YOU HAVE, THE MORE TIME ETTERNA WILL TAKE TO LOAD !**
 (that's why korean/chinese was removed, as etterna took triple the time to load with them)
 
 # How to add
