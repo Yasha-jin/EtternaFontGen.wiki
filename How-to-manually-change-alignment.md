@@ -1,6 +1,6 @@
 ## Intro
 As much as the tool try to have accurate alignment, the result might not be what you want.\
-However it is possible to change that yourself.\
+However it is possible to change that yourself.
 
 Inside the folder the generator, there is an ".ini" file. You can open that file with any text editor.\
 In that file, you will directly see a section named "[common]", and under that, there is the 2 values you'll be interested in :
