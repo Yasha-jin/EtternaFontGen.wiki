@@ -47,14 +47,13 @@ https://github.com/Yasha-jin/EtternaFontGen/assets/68703144/525e6a18-ab02-4ea9-9
 
 ## Bonus
 You should now be done, and have proper alignment.\
-However, you may also want to test the result more accurately in-game, as such, you can download this [Theme](https://github.com/Yasha-jin/Anomaly).
+However, you may also want to test the result more accurately in-game, as such, you can download [FontAlignTest.zip](https://github.com/Yasha-jin/EtternaFontGen/files/13901354/FontAlignTest.zip).
 
-To setup the theme for checking font, create a folder named "Fonts" in it, and move the font folder you generated in it.\
-Then create a "Common Large.redir" file alongside the folder, and put the path the .ini file of your folder inside of it.\
-_Example if you named your font "Common Large" with a font size of 48 : Common Large 48px/Common Large 48px_
+To setup the theme for checking font, move the font folder you generated in it.\
+Then in the "Common Large.redir" file, put the path to the .ini file.\
+_Example if you named your font "Common Large" with a font size of 24 : Common Large 24px/Common Large 24px_
 
-Now, inside this theme are a bunch of "Test" screen, the one we are interested in is the "FontAlignTest" screen, so click on that button.\
-And now you will have a screen with different alignement, Top/Center/Bottom, with different language.\
+Inside that theme is just a simple test screen with different alignment, Top/Center/Bottom, and different language.\
 Just look at the line to see if the result is what you want, if it is, goob job ! If not, play around with the value and see if there is a result you like.
 
-https://github.com/Yasha-jin/EtternaFontGen/assets/68703144/094d8ba9-60f2-40b8-9ade-b4dbf4f27226
+https://github.com/Yasha-jin/EtternaFontGen/assets/68703144/b6fabc64-b50e-4614-b9df-e1ecaf408030
