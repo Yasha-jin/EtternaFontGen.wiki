@@ -1,4 +1,4 @@
-# Info
+# Intro
 EtternaFontGen have a special feature in which you can add your custom characters set.
 
 The reason this exist is for 2 reasons :
