@@ -41,7 +41,7 @@ The value you'll get is the value you'll use for the "Baseline" line in the .ini
 
 Note: The "LineSpacing" value need to be the same value as the Baseline for proper spacing.
 
-### Warning, if your image is a (doubleres), you will need to divide those value by 2 in the ini file, and they must be rounded.
+**Warning, if your image is a (doubleres), you will need to divide those value by 2 in the ini file, and they must be rounded.**
 
 https://github.com/Yasha-jin/EtternaFontGen/assets/68703144/525e6a18-ab02-4ea9-96a2-962935b4ce15
 
