@@ -51,7 +51,7 @@ However, you may also want to test the result more accurately in-game, as such, 
 
 To setup the theme for checking font, create a folder named "Fonts" in it, and move the font folder you generated in it.\
 Then create a "Common Large.redir" file alongside the folder, and put the path the .ini file of your folder inside of it.\
-_Example if you named your font "Common Large" with a font size of 48 : Common Large 48px/Common Large 48px_\
+_Example if you named your font "Common Large" with a font size of 48 : Common Large 48px/Common Large 48px_
 
 Now, inside this theme are a bunch of "Test" screen, the one we are interested in is the "FontAlignTest" screen, so click on that button.\
 And now you will have a screen with different alignement, Top/Center/Bottom, with different language.\
