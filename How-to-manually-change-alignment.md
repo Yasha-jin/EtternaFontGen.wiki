@@ -17,7 +17,7 @@ First off, here is what "Top" and "Baseline" are :
 
 Here is a quick visual of where they are :
 
-![IniExplanation](https://github.com/Yasha-jin/EtternaFontGen/assets/68703144/cadf371d-92fe-4633-832f-ad2f6595b589)
+<img alt="IniExplanation2x" src="https://github.com/Yasha-jin/EtternaFontGen/assets/68703144/86787a2d-f678-4b46-bf75-427f99f35c6e">
 
 Those are where you'll want your value to be.
 
