@@ -12,7 +12,7 @@ In that file, you will directly see a section named "[common]", and under that, 
 If you want to change those value so they are more accurate, follow the step by step explanation on how to do it :
 ## Step 1
 First off, here is what "Top" and "Baseline" are :
-- "Top" marks where the game will align the top of text to. This value should match the top of most characters unless they have ascenders.
+- "Top" marks where the game will align the top of text to. This value should match the top of most capital letters.
 - "Baseline" marks where text is bottom aligned to, or the line where text "sits" on. This value should match the bottom of most characters unless they have descenders.
 
 Here is a quick visual of where they are :
